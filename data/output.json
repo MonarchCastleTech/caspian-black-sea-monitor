@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "caspian-black-sea-monitor",
-    "generated": "2026-11-28T07:33:32.942382+00:00",
+    "generated": "2026-11-28T19:54:18.246826+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -367,7 +367,7 @@
           "latest": "2026-11-22"
         }
       ],
-      "source_collected_at": "2026-11-28T07:33:32.942382+00:00"
+      "source_collected_at": "2026-11-28T19:54:18.246826+00:00"
     },
     "nato_posture": {
       "key": "nato_posture",
@@ -535,7 +535,7 @@
           "age_days": 31
         }
       ],
-      "source_collected_at": "2026-11-28T07:33:32.942382+00:00"
+      "source_collected_at": "2026-11-28T19:54:18.246826+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -737,7 +737,7 @@
           "age_days": 24
         }
       ],
-      "source_collected_at": "2026-11-28T07:33:32.942382+00:00"
+      "source_collected_at": "2026-11-28T19:54:18.246826+00:00"
     },
     "commodity_dislocation": {
       "key": "commodity_dislocation",
@@ -772,7 +772,7 @@
           "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
         }
       ],
-      "source_collected_at": "2026-11-28T07:33:32.942382+00:00"
+      "source_collected_at": "2026-11-28T19:54:18.246826+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -789,60 +789,60 @@
           "name": "Novorossiysk",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 20.8,
-          "max_precip_24h_mm": 2.2,
-          "pressure": 62.9,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "max_wind_ms": 20.5,
+          "max_precip_24h_mm": 5.3,
+          "pressure": 60.7,
+          "valid_to": "2026-12-05T18:00:00Z"
         },
         {
           "id": "port260",
           "name": "Constanta",
           "country": "Romania",
           "basin": "Black Sea",
-          "max_wind_ms": 15.7,
-          "max_precip_24h_mm": 18.2,
-          "pressure": 26.4,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "max_wind_ms": 16.0,
+          "max_precip_24h_mm": 1.8,
+          "pressure": 28.6,
+          "valid_to": "2026-12-05T18:00:00Z"
         },
         {
           "id": "port1112",
           "name": "Rostov-Na-Donu",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 7.2,
-          "max_precip_24h_mm": 0.2,
+          "max_wind_ms": 6.5,
+          "max_precip_24h_mm": 11.7,
           "pressure": 0.0,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "valid_to": "2026-12-05T18:00:00Z"
         },
         {
           "id": "port1139",
           "name": "Samsun",
           "country": "Türkiye",
           "basin": "Black Sea",
-          "max_wind_ms": 7.7,
-          "max_precip_24h_mm": 10.5,
+          "max_wind_ms": 7.8,
+          "max_precip_24h_mm": 6.5,
           "pressure": 0.0,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "valid_to": "2026-12-05T18:00:00Z"
         },
         {
           "id": "port100",
           "name": "Baku Port",
           "country": "Azerbaijan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 10.2,
-          "max_precip_24h_mm": 13.2,
+          "max_wind_ms": 11.3,
+          "max_precip_24h_mm": 11.6,
           "pressure": 0.0,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "valid_to": "2026-12-05T18:00:00Z"
         },
         {
           "id": "port16",
           "name": "Aktau Port",
           "country": "Kazakhstan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 9.8,
-          "max_precip_24h_mm": 8.7,
+          "max_wind_ms": 9.7,
+          "max_precip_24h_mm": 6.2,
           "pressure": 0.0,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "valid_to": "2026-12-05T18:00:00Z"
         },
         {
           "id": "port76",
@@ -850,30 +850,25 @@
           "country": "Russia",
           "basin": "Caspian Sea",
           "max_wind_ms": 6.8,
-          "max_precip_24h_mm": 5.5,
+          "max_precip_24h_mm": 0.4,
           "pressure": 0.0,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "valid_to": "2026-12-05T18:00:00Z"
         },
         {
           "id": "port1330",
           "name": "Turkmenbashi Port",
           "country": "Turkmenistan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 7.9,
-          "max_precip_24h_mm": 3.9,
+          "max_wind_ms": 7.7,
+          "max_precip_24h_mm": 1.3,
           "pressure": 0.0,
-          "valid_to": "2026-12-05T06:00:00Z"
+          "valid_to": "2026-12-05T18:00:00Z"
         }
       ],
-      "source_collected_at": "2026-11-28T07:33:32.942382+00:00"
+      "source_collected_at": "2026-11-28T19:54:18.246826+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-01T21:56:50.379859+00:00",
-      "score": 21.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-02T05:49:43.304115+00:00",
       "score": 25.2,
@@ -1166,6 +1161,11 @@
     },
     {
       "generated": "2026-11-28T07:33:32.942382+00:00",
+      "score": 30.9,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-11-28T19:54:18.246826+00:00",
       "score": 30.9,
       "status": "WATCH"
     }
