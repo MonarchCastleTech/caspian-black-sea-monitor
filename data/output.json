@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "caspian-black-sea-monitor",
-    "generated": "2026-12-02T02:02:33.832508+00:00",
+    "generated": "2026-12-03T06:57:50.318880+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 29.6,
-    "raw_score": 29.6,
+    "score": 31.7,
+    "raw_score": 31.7,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Caspian–Black Sea escalation pressure is watch at 29.6/100.",
+    "headline": "Caspian–Black Sea escalation pressure is watch at 31.7/100.",
     "interpretation": "The index combines physical maritime anomalies with independent institutional language, sanctions, commodity, and forward-weather signals. It is a screening warning, not an incident forecast."
   },
   "components": {
@@ -367,21 +367,47 @@
           "latest": "2026-11-27"
         }
       ],
-      "source_collected_at": "2026-12-02T02:02:33.832508+00:00"
+      "source_collected_at": "2026-12-03T06:57:50.318880+00:00"
     },
     "nato_posture": {
       "key": "nato_posture",
-      "score": 16.5,
+      "score": 24.7,
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 28,
-      "current_14d_weekly_equivalent": 2.0,
+      "coverage": 30,
+      "current_14d_weekly_equivalent": 2.75,
       "baseline_weekly_median": 2.0,
-      "anomaly_z": 0.0,
+      "anomaly_z": 0.25,
       "method": "Regional NATO publication-title term weight over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "date": "2026-12-02",
+          "title": "Nato Foreign Ministers Address Security Challenges And Strong Support For Ukraine",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+          "region_terms": [
+            "ukraine"
+          ],
+          "posture_terms": [
+            "security"
+          ],
+          "weight": 1.75,
+          "age_days": 1
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Nato Foreign Ministers Address Security Challenges And Strong Support For Ukraine",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+          "region_terms": [
+            "ukraine"
+          ],
+          "posture_terms": [
+            "security"
+          ],
+          "weight": 1.75,
+          "age_days": 1
+        },
         {
           "date": "2026-11-30",
           "title": "Nato And Ukraine Mark Ten Years Of Cooperation Through The Comprehensive Assistance Package",
@@ -391,7 +417,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 2
+          "age_days": 3
         },
         {
           "date": "2026-11-30",
@@ -402,7 +428,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 2
+          "age_days": 3
         },
         {
           "date": "2026-11-19",
@@ -413,7 +439,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 13
+          "age_days": 14
         },
         {
           "date": "2026-11-19",
@@ -424,7 +450,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 13
+          "age_days": 14
         },
         {
           "date": "2026-11-18",
@@ -437,7 +463,7 @@
             "defence"
           ],
           "weight": 2.0,
-          "age_days": 14
+          "age_days": 15
         },
         {
           "date": "2026-11-18",
@@ -450,7 +476,7 @@
             "defence"
           ],
           "weight": 2.0,
-          "age_days": 14
+          "age_days": 15
         },
         {
           "date": "2026-11-10",
@@ -461,7 +487,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 22
+          "age_days": 23
         },
         {
           "date": "2026-11-10",
@@ -472,7 +498,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 22
+          "age_days": 23
         },
         {
           "date": "2026-10-30",
@@ -485,7 +511,7 @@
             "threat"
           ],
           "weight": 2.5,
-          "age_days": 33
+          "age_days": 34
         },
         {
           "date": "2026-10-30",
@@ -498,50 +524,39 @@
             "threat"
           ],
           "weight": 2.5,
-          "age_days": 33
-        },
-        {
-          "date": "2026-10-29",
-          "title": "Natos Diana And Ukraine Strengthen Cooperation On Defence Innovation",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/10/29/natos-diana-and-ukraine-strengthen-cooperation-on-defence-innovation",
-          "region_terms": [
-            "ukraine"
-          ],
-          "posture_terms": [
-            "defence"
-          ],
-          "weight": 2.0,
-          "age_days": 34
-        },
-        {
-          "date": "2026-10-29",
-          "title": "Natos Diana And Ukraine Strengthen Cooperation On Defence Innovation",
-          "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/10/29/natos-diana-and-ukraine-strengthen-cooperation-on-defence-innovation",
-          "region_terms": [
-            "ukraine"
-          ],
-          "posture_terms": [
-            "defence"
-          ],
-          "weight": 2.0,
           "age_days": 34
         }
       ],
-      "source_collected_at": "2026-12-02T02:02:33.832508+00:00"
+      "source_collected_at": "2026-12-03T06:57:50.318880+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
-      "score": 32.2,
-      "status": "WATCH",
+      "score": 23.9,
+      "status": "BASELINE",
       "weight": 0.2,
       "available": true,
       "retained": false,
-      "coverage": 34,
-      "current_14d_weekly_equivalent": 11.75,
-      "baseline_weekly_median": 10.25,
-      "anomaly_z": 0.24,
+      "coverage": 35,
+      "current_14d_weekly_equivalent": 7.25,
+      "baseline_weekly_median": 11.25,
+      "anomaly_z": -0.51,
       "method": "Russia/Iran/region-linked OFAC title intensity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+          "action": "Iran-related Designation",
+          "date": "2026-12-02",
+          "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+          "region_terms": [
+            "iran"
+          ],
+          "posture_terms": [
+            "designation",
+            "targets"
+          ],
+          "weight": 4.5,
+          "age_days": 1
+        },
         {
           "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
           "action": "Iran-related Designations",
@@ -556,7 +571,7 @@
             "network"
           ],
           "weight": 5.5,
-          "age_days": 9
+          "age_days": 10
         },
         {
           "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
@@ -571,7 +586,7 @@
             "targets"
           ],
           "weight": 4.5,
-          "age_days": 12
+          "age_days": 13
         },
         {
           "title": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
@@ -586,7 +601,7 @@
             "sanction"
           ],
           "weight": 4.0,
-          "age_days": 13
+          "age_days": 14
         },
         {
           "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
@@ -601,7 +616,7 @@
             "targets"
           ],
           "weight": 4.5,
-          "age_days": 13
+          "age_days": 14
         },
         {
           "title": "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
@@ -615,7 +630,7 @@
             "designation"
           ],
           "weight": 2.5,
-          "age_days": 13
+          "age_days": 14
         },
         {
           "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
@@ -629,7 +644,7 @@
             "designation"
           ],
           "weight": 2.5,
-          "age_days": 13
+          "age_days": 14
         },
         {
           "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
@@ -645,7 +660,7 @@
             "sanction"
           ],
           "weight": 5.0,
-          "age_days": 14
+          "age_days": 15
         },
         {
           "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
@@ -661,7 +676,7 @@
             "targets"
           ],
           "weight": 5.5,
-          "age_days": 14
+          "age_days": 15
         },
         {
           "title": "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
@@ -677,7 +692,22 @@
             "sanction"
           ],
           "weight": 4.0,
-          "age_days": 26
+          "age_days": 27
+        },
+        {
+          "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
+          "action": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+          "date": "2026-11-04",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
+          "region_terms": [
+            "iran"
+          ],
+          "posture_terms": [
+            "designation",
+            "disrupt"
+          ],
+          "weight": 4.5,
+          "age_days": 29
         },
         {
           "title": "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
@@ -693,48 +723,15 @@
             "sanction"
           ],
           "weight": 4.0,
-          "age_days": 28
-        },
-        {
-          "title": "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
-          "action": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-          "date": "2026-11-04",
-          "url": "https://home.treasury.gov/news/press-releases/sb0681/",
-          "region_terms": [
-            "iran",
-            "iranian",
-            "maritime"
-          ],
-          "posture_terms": [
-            "designation",
-            "network",
-            "targets"
-          ],
-          "weight": 5.5,
-          "age_days": 28
-        },
-        {
-          "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
-          "action": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-          "date": "2026-11-04",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
-          "region_terms": [
-            "iran"
-          ],
-          "posture_terms": [
-            "designation",
-            "disrupt"
-          ],
-          "weight": 4.5,
-          "age_days": 28
+          "age_days": 29
         }
       ],
-      "source_collected_at": "2026-12-02T02:02:33.832508+00:00"
+      "source_collected_at": "2026-12-03T06:57:50.318880+00:00"
     },
     "commodity_dislocation": {
       "key": "commodity_dislocation",
-      "score": 18.6,
-      "status": "BASELINE",
+      "score": 34.3,
+      "status": "WATCH",
       "weight": 0.15,
       "available": true,
       "retained": false,
@@ -744,12 +741,12 @@
         {
           "id": "DCOILBRENTEU",
           "label": "Brent crude",
-          "score": 0.0,
-          "latest_date": "2026-11-24",
-          "latest_value": 91.8,
-          "change_pct": -1.23,
-          "direction": "down",
-          "robust_z": -0.02,
+          "score": 24.1,
+          "latest_date": "2026-12-01",
+          "latest_value": 98.28,
+          "change_pct": 7.06,
+          "direction": "up",
+          "robust_z": 1.1,
           "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         },
         {
@@ -764,11 +761,11 @@
           "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
         }
       ],
-      "source_collected_at": "2026-12-02T02:02:33.832508+00:00"
+      "source_collected_at": "2026-12-03T06:57:50.318880+00:00"
     },
     "port_weather": {
       "key": "port_weather",
-      "score": 6.9,
+      "score": 0.0,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
@@ -777,95 +774,90 @@
       "method": "Seven-day maximum wind and daily precipitation at eight high-activity basin ports.",
       "evidence": [
         {
-          "id": "port833",
-          "name": "Novorossiysk",
-          "country": "Russia",
-          "basin": "Black Sea",
-          "max_wind_ms": 15.7,
-          "max_precip_24h_mm": 5.6,
-          "pressure": 26.4,
-          "valid_to": "2026-12-09T00:00:00Z"
-        },
-        {
           "id": "port1112",
           "name": "Rostov-Na-Donu",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 5.9,
-          "max_precip_24h_mm": 4.1,
+          "max_wind_ms": 6.3,
+          "max_precip_24h_mm": 4.7,
           "pressure": 0.0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
+        },
+        {
+          "id": "port833",
+          "name": "Novorossiysk",
+          "country": "Russia",
+          "basin": "Black Sea",
+          "max_wind_ms": 10.3,
+          "max_precip_24h_mm": 7.0,
+          "pressure": 0.0,
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port260",
           "name": "Constanta",
           "country": "Romania",
           "basin": "Black Sea",
-          "max_wind_ms": 10.4,
-          "max_precip_24h_mm": 0.3,
+          "max_wind_ms": 9.2,
+          "max_precip_24h_mm": 0.9,
           "pressure": 0.0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port1139",
           "name": "Samsun",
           "country": "Türkiye",
           "basin": "Black Sea",
-          "max_wind_ms": 8.4,
-          "max_precip_24h_mm": 20.1,
+          "max_wind_ms": 8.7,
+          "max_precip_24h_mm": 16.3,
           "pressure": 0.0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port100",
           "name": "Baku Port",
           "country": "Azerbaijan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 11.2,
-          "max_precip_24h_mm": 4.0,
+          "max_wind_ms": 12.0,
+          "max_precip_24h_mm": 9.8,
           "pressure": 0.0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port16",
           "name": "Aktau Port",
           "country": "Kazakhstan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 10.0,
-          "max_precip_24h_mm": 0.4,
+          "max_wind_ms": 9.1,
+          "max_precip_24h_mm": 4.3,
           "pressure": 0.0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port76",
           "name": "Astrakhan Port",
           "country": "Russia",
           "basin": "Caspian Sea",
-          "max_wind_ms": 6.0,
-          "max_precip_24h_mm": 1.1,
+          "max_wind_ms": 7.0,
+          "max_precip_24h_mm": 11.3,
           "pressure": 0.0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port1330",
           "name": "Turkmenbashi Port",
           "country": "Turkmenistan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 9.2,
-          "max_precip_24h_mm": 5.9,
+          "max_wind_ms": 8.4,
+          "max_precip_24h_mm": 12.9,
           "pressure": 0.0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-02T02:02:33.832508+00:00"
+      "source_collected_at": "2026-12-03T06:57:50.318880+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-04T06:01:50.225179+00:00",
-      "score": 32.8,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-04T14:23:00.240142+00:00",
       "score": 32.8,
@@ -1159,6 +1151,11 @@
     {
       "generated": "2026-12-02T02:02:33.832508+00:00",
       "score": 29.6,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-03T06:57:50.318880+00:00",
+      "score": 31.7,
       "status": "WATCH"
     }
   ],
