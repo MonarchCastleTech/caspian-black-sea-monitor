@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "caspian-black-sea-monitor",
-    "generated": "2026-12-04T20:40:58.427317+00:00",
+    "generated": "2026-12-05T07:28:11.821726+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 30.8,
-    "raw_score": 30.8,
+    "score": 31.1,
+    "raw_score": 31.1,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Caspian–Black Sea escalation pressure is watch at 30.8/100.",
+    "headline": "Caspian–Black Sea escalation pressure is watch at 31.1/100.",
     "interpretation": "The index combines physical maritime anomalies with independent institutional language, sanctions, commodity, and forward-weather signals. It is a screening warning, not an incident forecast."
   },
   "components": {
@@ -367,7 +367,7 @@
           "latest": "2026-11-27"
         }
       ],
-      "source_collected_at": "2026-12-04T20:40:58.427317+00:00"
+      "source_collected_at": "2026-12-05T07:28:11.821726+00:00"
     },
     "nato_posture": {
       "key": "nato_posture",
@@ -393,7 +393,7 @@
             "security"
           ],
           "weight": 1.75,
-          "age_days": 2
+          "age_days": 3
         },
         {
           "date": "2026-12-02",
@@ -406,7 +406,7 @@
             "security"
           ],
           "weight": 1.75,
-          "age_days": 2
+          "age_days": 3
         },
         {
           "date": "2026-11-30",
@@ -417,7 +417,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 4
+          "age_days": 5
         },
         {
           "date": "2026-11-30",
@@ -428,7 +428,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 4
+          "age_days": 5
         },
         {
           "date": "2026-11-19",
@@ -439,7 +439,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 15
+          "age_days": 16
         },
         {
           "date": "2026-11-19",
@@ -450,7 +450,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 15
+          "age_days": 16
         },
         {
           "date": "2026-11-18",
@@ -463,7 +463,7 @@
             "defence"
           ],
           "weight": 2.0,
-          "age_days": 16
+          "age_days": 17
         },
         {
           "date": "2026-11-18",
@@ -476,7 +476,7 @@
             "defence"
           ],
           "weight": 2.0,
-          "age_days": 16
+          "age_days": 17
         },
         {
           "date": "2026-11-10",
@@ -487,7 +487,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 24
+          "age_days": 25
         },
         {
           "date": "2026-11-10",
@@ -498,10 +498,10 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 24
+          "age_days": 25
         }
       ],
-      "source_collected_at": "2026-12-04T20:40:58.427317+00:00"
+      "source_collected_at": "2026-12-05T07:28:11.821726+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -529,7 +529,7 @@
             "targets"
           ],
           "weight": 4.5,
-          "age_days": 2
+          "age_days": 3
         },
         {
           "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
@@ -545,7 +545,7 @@
             "network"
           ],
           "weight": 5.5,
-          "age_days": 11
+          "age_days": 12
         },
         {
           "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
@@ -560,7 +560,7 @@
             "targets"
           ],
           "weight": 4.5,
-          "age_days": 14
+          "age_days": 15
         },
         {
           "title": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
@@ -575,7 +575,7 @@
             "sanction"
           ],
           "weight": 4.0,
-          "age_days": 15
+          "age_days": 16
         },
         {
           "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
@@ -590,7 +590,7 @@
             "targets"
           ],
           "weight": 4.5,
-          "age_days": 15
+          "age_days": 16
         },
         {
           "title": "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
@@ -604,7 +604,7 @@
             "designation"
           ],
           "weight": 2.5,
-          "age_days": 15
+          "age_days": 16
         },
         {
           "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
@@ -618,7 +618,7 @@
             "designation"
           ],
           "weight": 2.5,
-          "age_days": 15
+          "age_days": 16
         },
         {
           "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
@@ -634,7 +634,7 @@
             "sanction"
           ],
           "weight": 5.0,
-          "age_days": 16
+          "age_days": 17
         },
         {
           "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
@@ -650,7 +650,7 @@
             "targets"
           ],
           "weight": 5.5,
-          "age_days": 16
+          "age_days": 17
         },
         {
           "title": "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
@@ -666,7 +666,7 @@
             "sanction"
           ],
           "weight": 4.0,
-          "age_days": 28
+          "age_days": 29
         },
         {
           "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
@@ -681,7 +681,7 @@
             "disrupt"
           ],
           "weight": 4.5,
-          "age_days": 30
+          "age_days": 31
         },
         {
           "title": "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
@@ -697,10 +697,10 @@
             "sanction"
           ],
           "weight": 4.0,
-          "age_days": 30
+          "age_days": 31
         }
       ],
-      "source_collected_at": "2026-12-04T20:40:58.427317+00:00"
+      "source_collected_at": "2026-12-05T07:28:11.821726+00:00"
     },
     "commodity_dislocation": {
       "key": "commodity_dislocation",
@@ -735,11 +735,11 @@
           "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
         }
       ],
-      "source_collected_at": "2026-12-04T20:40:58.427317+00:00"
+      "source_collected_at": "2026-12-05T07:28:11.821726+00:00"
     },
     "port_weather": {
       "key": "port_weather",
-      "score": 6.5,
+      "score": 9.3,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
@@ -752,91 +752,86 @@
           "name": "Novorossiysk",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 14.7,
-          "max_precip_24h_mm": 11.9,
-          "pressure": 19.3,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "max_wind_ms": 16.6,
+          "max_precip_24h_mm": 32.1,
+          "pressure": 32.9,
+          "valid_to": "2026-12-12T06:00:00Z"
         },
         {
           "id": "port100",
           "name": "Baku Port",
           "country": "Azerbaijan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 12.8,
-          "max_precip_24h_mm": 11.5,
-          "pressure": 5.7,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "max_wind_ms": 12.4,
+          "max_precip_24h_mm": 13.0,
+          "pressure": 2.9,
+          "valid_to": "2026-12-12T06:00:00Z"
         },
         {
           "id": "port1112",
           "name": "Rostov-Na-Donu",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 5.3,
-          "max_precip_24h_mm": 3.9,
+          "max_wind_ms": 6.8,
+          "max_precip_24h_mm": 7.0,
           "pressure": 0.0,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "valid_to": "2026-12-12T06:00:00Z"
         },
         {
           "id": "port260",
           "name": "Constanta",
           "country": "Romania",
           "basin": "Black Sea",
-          "max_wind_ms": 11.4,
+          "max_wind_ms": 10.7,
           "max_precip_24h_mm": 0.8,
           "pressure": 0.0,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "valid_to": "2026-12-12T06:00:00Z"
         },
         {
           "id": "port1139",
           "name": "Samsun",
           "country": "Türkiye",
           "basin": "Black Sea",
-          "max_wind_ms": 8.7,
-          "max_precip_24h_mm": 10.6,
+          "max_wind_ms": 9.7,
+          "max_precip_24h_mm": 14.4,
           "pressure": 0.0,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "valid_to": "2026-12-12T06:00:00Z"
         },
         {
           "id": "port16",
           "name": "Aktau Port",
           "country": "Kazakhstan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 9.7,
-          "max_precip_24h_mm": 6.1,
+          "max_wind_ms": 10.9,
+          "max_precip_24h_mm": 9.8,
           "pressure": 0.0,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "valid_to": "2026-12-12T06:00:00Z"
         },
         {
           "id": "port76",
           "name": "Astrakhan Port",
           "country": "Russia",
           "basin": "Caspian Sea",
-          "max_wind_ms": 7.8,
-          "max_precip_24h_mm": 2.7,
+          "max_wind_ms": 7.4,
+          "max_precip_24h_mm": 5.9,
           "pressure": 0.0,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "valid_to": "2026-12-12T06:00:00Z"
         },
         {
           "id": "port1330",
           "name": "Turkmenbashi Port",
           "country": "Turkmenistan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 9.1,
-          "max_precip_24h_mm": 1.1,
+          "max_wind_ms": 9.2,
+          "max_precip_24h_mm": 1.3,
           "pressure": 0.0,
-          "valid_to": "2026-12-11T18:00:00Z"
+          "valid_to": "2026-12-12T06:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-04T20:40:58.427317+00:00"
+      "source_collected_at": "2026-12-05T07:28:11.821726+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-05T06:29:22.458492+00:00",
-      "score": 38.2,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-05T19:51:14.959291+00:00",
       "score": 39.6,
@@ -1130,6 +1125,11 @@
     {
       "generated": "2026-12-04T20:40:58.427317+00:00",
       "score": 30.8,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-05T07:28:11.821726+00:00",
+      "score": 31.1,
       "status": "WATCH"
     }
   ],
