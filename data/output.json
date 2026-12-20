@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "caspian-black-sea-monitor",
-    "generated": "2026-12-20T11:57:43.382138+00:00",
+    "generated": "2026-12-20T17:11:24.693794+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -369,7 +369,7 @@
           "latest": "2026-12-11"
         }
       ],
-      "source_collected_at": "2026-12-20T11:57:43.382138+00:00"
+      "source_collected_at": "2026-12-20T17:11:24.693794+00:00"
     },
     "nato_posture": {
       "key": "nato_posture",
@@ -481,7 +481,7 @@
           "age_days": 32
         }
       ],
-      "source_collected_at": "2026-12-20T11:57:43.382138+00:00"
+      "source_collected_at": "2026-12-20T17:11:24.693794+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -496,7 +496,7 @@
       "anomaly_z": 0.0,
       "method": "Russia/Iran/region-linked OFAC title intensity over 14 days versus 12 prior weeks.",
       "evidence": [],
-      "source_collected_at": "2026-12-20T11:57:43.382138+00:00"
+      "source_collected_at": "2026-12-20T17:11:24.693794+00:00"
     },
     "commodity_dislocation": {
       "key": "commodity_dislocation",
@@ -549,30 +549,30 @@
           "name": "Rostov-Na-Donu",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 6.6,
+          "max_wind_ms": 6.8,
           "max_precip_24h_mm": 1.1,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         },
         {
           "id": "port833",
           "name": "Novorossiysk",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 8.9,
+          "max_wind_ms": 7.9,
           "max_precip_24h_mm": 1.0,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         },
         {
           "id": "port260",
           "name": "Constanta",
           "country": "Romania",
           "basin": "Black Sea",
-          "max_wind_ms": 9.3,
+          "max_wind_ms": 9.9,
           "max_precip_24h_mm": 4.8,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         },
         {
           "id": "port1139",
@@ -582,7 +582,7 @@
           "max_wind_ms": 7.0,
           "max_precip_24h_mm": 5.1,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         },
         {
           "id": "port100",
@@ -590,19 +590,19 @@
           "country": "Azerbaijan",
           "basin": "Caspian Sea",
           "max_wind_ms": 6.4,
-          "max_precip_24h_mm": 1.2,
+          "max_precip_24h_mm": 0.6,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         },
         {
           "id": "port16",
           "name": "Aktau Port",
           "country": "Kazakhstan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 12.0,
+          "max_wind_ms": 11.9,
           "max_precip_24h_mm": 0.4,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         },
         {
           "id": "port76",
@@ -610,30 +610,25 @@
           "country": "Russia",
           "basin": "Caspian Sea",
           "max_wind_ms": 8.1,
-          "max_precip_24h_mm": 0.6,
+          "max_precip_24h_mm": 0.2,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         },
         {
           "id": "port1330",
           "name": "Turkmenbashi Port",
           "country": "Turkmenistan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 8.9,
+          "max_wind_ms": 9.5,
           "max_precip_24h_mm": 0.0,
           "pressure": 0.0,
-          "valid_to": "2026-12-27T06:00:00Z"
+          "valid_to": "2026-12-27T12:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-20T11:57:43.382138+00:00"
+      "source_collected_at": "2026-12-20T17:11:24.693794+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-18T07:10:24.666257+00:00",
-      "score": 19.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-18T20:23:10.750731+00:00",
       "score": 25.7,
@@ -926,6 +921,11 @@
     },
     {
       "generated": "2026-12-20T11:57:43.382138+00:00",
+      "score": 26.9,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-20T17:11:24.693794+00:00",
       "score": 26.9,
       "status": "WATCH"
     }
