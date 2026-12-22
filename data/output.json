@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "caspian-black-sea-monitor",
-    "generated": "2026-12-21T14:55:13.521614+00:00",
+    "generated": "2026-12-22T00:23:37.849737+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -10,7 +10,6 @@
     "confidence": "MEDIUM",
     "source_notes": [
       "maritime_flow: retained validated snapshot (RuntimeError)",
-      "commodity_dislocation: retained validated snapshot (HTTPError)",
       "port_weather: retained validated snapshot (RuntimeError)"
     ]
   },
@@ -398,7 +397,7 @@
             "security"
           ],
           "weight": 1.75,
-          "age_days": 19
+          "age_days": 20
         },
         {
           "date": "2026-12-02",
@@ -411,7 +410,7 @@
             "security"
           ],
           "weight": 1.75,
-          "age_days": 19
+          "age_days": 20
         },
         {
           "date": "2026-11-30",
@@ -422,7 +421,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 21
+          "age_days": 22
         },
         {
           "date": "2026-11-30",
@@ -433,7 +432,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 21
+          "age_days": 22
         },
         {
           "date": "2026-11-19",
@@ -444,7 +443,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 32
+          "age_days": 33
         },
         {
           "date": "2026-11-19",
@@ -455,7 +454,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 32
+          "age_days": 33
         },
         {
           "date": "2026-11-18",
@@ -468,7 +467,7 @@
             "defence"
           ],
           "weight": 2.0,
-          "age_days": 33
+          "age_days": 34
         },
         {
           "date": "2026-11-18",
@@ -481,10 +480,10 @@
             "defence"
           ],
           "weight": 2.0,
-          "age_days": 33
+          "age_days": 34
         }
       ],
-      "source_collected_at": "2026-12-21T14:55:13.521614+00:00"
+      "source_collected_at": "2026-12-22T00:23:37.849737+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -499,7 +498,7 @@
       "anomaly_z": 0.0,
       "method": "Russia/Iran/region-linked OFAC title intensity over 14 days versus 12 prior weeks.",
       "evidence": [],
-      "source_collected_at": "2026-12-21T14:55:13.521614+00:00"
+      "source_collected_at": "2026-12-22T00:23:37.849737+00:00"
     },
     "commodity_dislocation": {
       "key": "commodity_dislocation",
@@ -507,7 +506,7 @@
       "status": "ELEVATED",
       "weight": 0.15,
       "available": true,
-      "retained": true,
+      "retained": false,
       "coverage": 2,
       "method": "Absolute robust-z dislocation of five-observation Brent and one-month wheat returns.",
       "evidence": [
@@ -534,8 +533,7 @@
           "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
         }
       ],
-      "source_collected_at": "2026-12-18T21:51:14.611180+00:00",
-      "retained_reason": "Current fetch failed: HTTPError"
+      "source_collected_at": "2026-12-22T00:23:37.849737+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -633,11 +631,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-20T06:59:33.820095+00:00",
-      "score": 38.6,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-20T19:59:02.062496+00:00",
       "score": 37.6,
@@ -930,6 +923,11 @@
     },
     {
       "generated": "2026-12-21T14:55:13.521614+00:00",
+      "score": 26.9,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-22T00:23:37.849737+00:00",
       "score": 26.9,
       "status": "WATCH"
     }
