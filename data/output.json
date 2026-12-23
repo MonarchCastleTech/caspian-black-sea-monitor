@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "caspian-black-sea-monitor",
-    "generated": "2026-12-22T22:56:05.564503+00:00",
+    "generated": "2026-12-23T05:48:56.940778+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -367,7 +367,7 @@
           "latest": "2026-12-18"
         }
       ],
-      "source_collected_at": "2026-12-22T22:56:05.564503+00:00"
+      "source_collected_at": "2026-12-23T05:48:56.940778+00:00"
     },
     "nato_posture": {
       "key": "nato_posture",
@@ -393,7 +393,7 @@
             "security"
           ],
           "weight": 1.75,
-          "age_days": 20
+          "age_days": 21
         },
         {
           "date": "2026-12-02",
@@ -406,7 +406,7 @@
             "security"
           ],
           "weight": 1.75,
-          "age_days": 20
+          "age_days": 21
         },
         {
           "date": "2026-11-30",
@@ -417,7 +417,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 22
+          "age_days": 23
         },
         {
           "date": "2026-11-30",
@@ -428,7 +428,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 22
+          "age_days": 23
         },
         {
           "date": "2026-11-19",
@@ -439,7 +439,7 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 33
+          "age_days": 34
         },
         {
           "date": "2026-11-19",
@@ -450,36 +450,10 @@
           ],
           "posture_terms": [],
           "weight": 1.0,
-          "age_days": 33
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Nato Secretary General Welcomes Strong Allied Support At Ukraine Defence Contact Group Meeting",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/18/nato-secretary-general-welcomes-strong-allied-support-at-ukraine-defence-contact-group-meeting",
-          "region_terms": [
-            "ukraine"
-          ],
-          "posture_terms": [
-            "defence"
-          ],
-          "weight": 2.0,
-          "age_days": 34
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Nato Secretary General Welcomes Strong Allied Support At Ukraine Defence Contact Group Meeting",
-          "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/11/18/nato-secretary-general-welcomes-strong-allied-support-at-ukraine-defence-contact-group-meeting",
-          "region_terms": [
-            "ukraine"
-          ],
-          "posture_terms": [
-            "defence"
-          ],
-          "weight": 2.0,
           "age_days": 34
         }
       ],
-      "source_collected_at": "2026-12-22T22:56:05.564503+00:00"
+      "source_collected_at": "2026-12-23T05:48:56.940778+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -494,7 +468,7 @@
       "anomaly_z": 0.0,
       "method": "Russia/Iran/region-linked OFAC title intensity over 14 days versus 12 prior weeks.",
       "evidence": [],
-      "source_collected_at": "2026-12-22T22:56:05.564503+00:00"
+      "source_collected_at": "2026-12-23T05:48:56.940778+00:00"
     },
     "commodity_dislocation": {
       "key": "commodity_dislocation",
@@ -529,7 +503,7 @@
           "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
         }
       ],
-      "source_collected_at": "2026-12-22T22:56:05.564503+00:00"
+      "source_collected_at": "2026-12-23T05:48:56.940778+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -546,60 +520,60 @@
           "name": "Rostov-Na-Donu",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 7.0,
-          "max_precip_24h_mm": 1.7,
+          "max_wind_ms": 7.1,
+          "max_precip_24h_mm": 2.7,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         },
         {
           "id": "port833",
           "name": "Novorossiysk",
           "country": "Russia",
           "basin": "Black Sea",
-          "max_wind_ms": 8.6,
-          "max_precip_24h_mm": 1.0,
+          "max_wind_ms": 9.1,
+          "max_precip_24h_mm": 4.5,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         },
         {
           "id": "port260",
           "name": "Constanta",
           "country": "Romania",
           "basin": "Black Sea",
-          "max_wind_ms": 7.1,
-          "max_precip_24h_mm": 6.6,
+          "max_wind_ms": 7.2,
+          "max_precip_24h_mm": 4.7,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         },
         {
           "id": "port1139",
           "name": "Samsun",
           "country": "Türkiye",
           "basin": "Black Sea",
-          "max_wind_ms": 6.4,
-          "max_precip_24h_mm": 7.7,
+          "max_wind_ms": 5.7,
+          "max_precip_24h_mm": 5.2,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         },
         {
           "id": "port100",
           "name": "Baku Port",
           "country": "Azerbaijan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 8.5,
-          "max_precip_24h_mm": 0.6,
+          "max_wind_ms": 8.1,
+          "max_precip_24h_mm": 1.0,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         },
         {
           "id": "port16",
           "name": "Aktau Port",
           "country": "Kazakhstan",
           "basin": "Caspian Sea",
-          "max_wind_ms": 11.3,
-          "max_precip_24h_mm": 2.0,
+          "max_wind_ms": 11.5,
+          "max_precip_24h_mm": 0.5,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         },
         {
           "id": "port76",
@@ -607,9 +581,9 @@
           "country": "Russia",
           "basin": "Caspian Sea",
           "max_wind_ms": 8.3,
-          "max_precip_24h_mm": 1.1,
+          "max_precip_24h_mm": 6.3,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         },
         {
           "id": "port1330",
@@ -617,20 +591,15 @@
           "country": "Turkmenistan",
           "basin": "Caspian Sea",
           "max_wind_ms": 7.8,
-          "max_precip_24h_mm": 1.1,
+          "max_precip_24h_mm": 0.2,
           "pressure": 0.0,
-          "valid_to": "2026-12-29T18:00:00Z"
+          "valid_to": "2026-12-30T00:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-22T22:56:05.564503+00:00"
+      "source_collected_at": "2026-12-23T05:48:56.940778+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-21T19:05:06.998292+00:00",
-      "score": 38.3,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-22T06:31:31.495993+00:00",
       "score": 38.4,
@@ -923,6 +892,11 @@
     },
     {
       "generated": "2026-12-22T22:56:05.564503+00:00",
+      "score": 22.5,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-23T05:48:56.940778+00:00",
       "score": 22.5,
       "status": "BASELINE"
     }
