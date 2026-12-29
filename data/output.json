@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "caspian-black-sea-monitor",
-    "generated": "2026-12-29T01:45:13.632548+00:00",
+    "generated": "2026-12-29T14:53:14.457637+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -14,11 +14,11 @@
     ]
   },
   "warning": {
-    "score": 20.9,
-    "raw_score": 20.9,
+    "score": 21.9,
+    "raw_score": 21.9,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Caspian–Black Sea escalation pressure is baseline at 20.9/100.",
+    "headline": "Caspian–Black Sea escalation pressure is baseline at 21.9/100.",
     "interpretation": "The index combines physical maritime anomalies with independent institutional language, sanctions, commodity, and forward-weather signals. It is a screening warning, not an incident forecast."
   },
   "components": {
@@ -375,17 +375,28 @@
     },
     "nato_posture": {
       "key": "nato_posture",
-      "score": 0.0,
+      "score": 4.1,
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 27,
-      "current_14d_weekly_equivalent": 0.0,
+      "coverage": 28,
+      "current_14d_weekly_equivalent": 0.5,
       "baseline_weekly_median": 2.5,
-      "anomaly_z": -0.84,
+      "anomaly_z": -0.67,
       "method": "Regional NATO publication-title term weight over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "date": "2026-12-24",
+          "title": "Statement By The Nato Secretary General On The Us Brokered Ceasefire In Ukraine",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/24/statement-by-the-nato-secretary-general-on-the-us-brokered-ceasefire-in-ukraine",
+          "region_terms": [
+            "ukraine"
+          ],
+          "posture_terms": [],
+          "weight": 1.0,
+          "age_days": 5
+        },
         {
           "date": "2026-12-02",
           "title": "Nato Foreign Ministers Address Security Challenges And Strong Support For Ukraine",
@@ -435,7 +446,7 @@
           "age_days": 29
         }
       ],
-      "source_collected_at": "2026-12-29T01:45:13.632548+00:00"
+      "source_collected_at": "2026-12-29T14:53:14.457637+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -450,7 +461,7 @@
       "anomaly_z": 0.0,
       "method": "Russia/Iran/region-linked OFAC title intensity over 14 days versus 12 prior weeks.",
       "evidence": [],
-      "source_collected_at": "2026-12-29T01:45:13.632548+00:00"
+      "source_collected_at": "2026-12-29T14:53:14.457637+00:00"
     },
     "commodity_dislocation": {
       "key": "commodity_dislocation",
@@ -485,7 +496,7 @@
           "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
         }
       ],
-      "source_collected_at": "2026-12-29T01:45:13.632548+00:00"
+      "source_collected_at": "2026-12-29T14:53:14.457637+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -583,11 +594,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-12-01T01:47:55.253724+00:00",
-      "score": 33.3,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-12-02T02:02:33.832508+00:00",
       "score": 29.6,
@@ -881,6 +887,11 @@
     {
       "generated": "2026-12-29T01:45:13.632548+00:00",
       "score": 20.9,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-29T14:53:14.457637+00:00",
+      "score": 21.9,
       "status": "BASELINE"
     }
   ],
